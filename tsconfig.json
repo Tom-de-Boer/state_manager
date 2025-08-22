@@ -1,0 +1,68 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    // "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    // Set up type checking to use "expected" ES modules and native resolution
+    "target": "es2020",
+    "module": "es2020",
+
+    // Instruct typescript language server to look inside js files and
+    // check them. Also, avoid creating ".d.ts" files (we'll do this manually
+    // on an as-needed basis)
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "types": [],
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // we only use to typecheck so no outputs needed
+    // and currently causes errors when checking the emit / export of the react code (couldnot disable this)
+    // Other Outputs
+    // "sourceMap": true,
+    // "declaration": true,
+    // "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noPropertyAccessFromIndexSignature": true,
+
+    // from earlier tsconfig of digital signing
+    "resolveJsonModule": true,
+    "moduleResolution": "node",
+
+    // Recommended Options
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "auto",
+    "skipLibCheck": true,
+
+    // advice from book "effective typescript"
+    "strictNullChecks": true,
+
+    // what I read online
+    "erasableSyntaxOnly": true
+  },
+  "files": ["src/index.js"]
+  // "exclude": [
+  //   "js/libs/es-react@16.13.1/react.js"
+  // ]
+}

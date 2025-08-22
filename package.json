@@ -1,0 +1,30 @@
+{
+  "name": "state_manager",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tsc": "tsc",
+    "prettier": "prettier . --write",
+    "eslint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tom-de-Boer/state_manager.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "types": "./src/index.d.ts",
+  "bugs": {
+    "url": "https://github.com/Tom-de-Boer/state_manager/issues"
+  },
+  "homepage": "https://github.com/Tom-de-Boer/state_manager#readme",
+  "description": "",
+  "devDependencies": {
+    "eslint": "9.34.0",
+    "jiti": "2.5.1",
+    "prettier": "3.6.2",
+    "typescript": "5.9.2",
+    "typescript-eslint": "8.40.0"
+  }
+}
