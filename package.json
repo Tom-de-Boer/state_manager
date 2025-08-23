@@ -14,7 +14,7 @@
   },
   "author": "",
   "license": "ISC",
-  "types": "./src/index.d.ts",
+  "types": "./src/index.ts",
   "bugs": {
     "url": "https://github.com/Tom-de-Boer/state_manager/issues"
   },

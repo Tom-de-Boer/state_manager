@@ -61,7 +61,7 @@
     // what I read online
     "erasableSyntaxOnly": true
   },
-  "files": ["src/index.js"]
+  "files": ["src/index.ts"]
   // "exclude": [
   //   "js/libs/es-react@16.13.1/react.js"
   // ]

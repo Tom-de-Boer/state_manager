@@ -1,5 +1,6 @@
 
 
+
 export type Dispatch<Msg> = (msg: Msg) => void;
 export type Init<Model> = () => Model;
 export type Update<Msg, Model> = (msg: Msg, model: Model) => Model;
@@ -21,7 +22,7 @@ export interface CreateAppParms<Msg, Model, ViewElement> {
   view: View<Msg, Model, ViewElement>;
 }
 
-export type CreateApp<Msg, Model, ViewElement> = (parms: CreateAppParms<Msg, Model, ViewElement>) => (() => ViewElement);
+export type CreateApp = <Msg, Model, ViewElement>(parms: CreateAppParms<Msg, Model, ViewElement>) => (() => ViewElement);
 
 export interface RenderAppParms<Msg, Model, ViewElement> {
   containerDomElement: HTMLElement;
@@ -37,12 +38,6 @@ export type Msg<T extends string, Data> = Expand<Exact<{
   type: T,
   data: Data,
 }>>
-
-export type Msg2<T extends string, Data> = {
-  type: T,
-  data: Data,
-}
-
 
 // expands object types one level deep
 type Expand<T> = T extends infer O ? { [K in keyof O]: O[K] } : never;
